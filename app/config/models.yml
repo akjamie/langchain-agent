@@ -1,0 +1,33 @@
+models:
+  tongyi:
+    provider: tongyi
+    class: langchain_community.chat_models.tongyi.ChatTongyi
+    model: qwen-plus-2025-07-28
+    params:
+      temperature: 0.7
+
+  deepseek-chat:
+    provider: deepseek
+    class: langchain_deepseek.ChatDeepSeek
+    model: deepseek-chat
+    params:
+      temperature: 0.8
+
+  deepseek-reasoner:
+    provider: deepseek
+    class: langchain_deepseek.ChatDeepSeek
+    model: deepseek-chat
+    params:
+      temperature: 0.8
+
+  jina-code-embeddings-05b:
+    provider: jina
+    class: langchain_huggingface.HuggingFaceEmbeddings
+    path: models/jina-code-embeddings-0.5b
+    offline: true
+    
+  bge-m3:
+    provider: baai
+    class: langchain_huggingface.HuggingFaceEmbeddings
+    path: models/bge-m3
+    offline: true

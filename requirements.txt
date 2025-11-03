@@ -1,0 +1,43 @@
+# import below latest packages
+fastapi==0.120.3
+uvicorn==0.38.0
+pydantic==2.12.3
+pydantic-settings==2.11.0
+pydantic_core==2.41.4
+langchain==1.0.3
+
+# LangGraph and checkpoint
+langgraph==1.0.2
+langgraph-checkpoint-postgres==3.0.0
+langgraph-checkpoint-mongodb==0.2.1
+langchain-tavily==0.2.12
+
+# For Qwen
+langchain-community==0.4.1
+dashscope==1.24.9
+
+# For Deepseek
+langchain-deepseek==1.0.0
+
+# For Jina code embedding model
+langchain_huggingface==1.0.0    
+sentence-transformers==5.1.2
+
+
+# Vector and Graph databases
+langchain-qdrant==1.1.0
+langchain-neo4j==0.6.0
+qdrant-client==1.15.1
+
+# Code parsing
+tree-sitter>=0.21.0
+tree-sitter-python>=0.21.0
+
+# Additional utilities
+gitpython==3.1.45
+python-multipart==0.0.20
+pyyaml==6.0.3
+
+# Postgres client
+psycopg-binary==3.2.12
+psycopg2==2.9.11
